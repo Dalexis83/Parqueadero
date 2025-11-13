@@ -1,2 +1,2 @@
 # Parqueadero
-Uso de libreris dinamicas para la gestión de un parqueadero
+Uso de librerias dinámicas para la gestión de un parqueadero.
